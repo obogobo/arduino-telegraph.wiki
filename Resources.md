@@ -1,7 +1,9 @@
 buzz words to research
 ---
 FTDI cable
+
 breakout board
+
 GPIO pins
 
 about the chip
